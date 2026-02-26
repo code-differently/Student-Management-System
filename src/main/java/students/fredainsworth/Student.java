@@ -12,19 +12,14 @@ public class Student extends Person {
 
     @Override
     public void getSummary() {
-        super.getSummary();
-        System.out.println("Grade level: "+ getGradeLevel()+"| GPA"+getGpa());
-
+        System.out.println("Student: "+this.getFirstName()+" "+this.getLastName()+" | Grade level: "+ getGradeLevel()+"| GPA: "+getGpa()+"| "+ this.honorRoll());
     }
-
     public int getGradeLevel() {
         return gradeLevel;
     }
-
     public void setGradeLevel(int gradeLevel) {
         this.gradeLevel = gradeLevel;
     }
-
     public double getGpa() {
         return gpa;
     }
@@ -32,12 +27,10 @@ public class Student extends Person {
     public void setGpa(double gpa) {
         this.gpa = gpa;
     }
-    public boolean isOnHonorRoll(){
-        boolean hr;
+    public String honorRoll(){
         if (gpa>3.0){
-            hr=true;
-        }else hr=false;
-        return hr;
+            return "Honor Roll: Yes";
+        }else
+            return "Honor Roll: No";
     }
-
 }

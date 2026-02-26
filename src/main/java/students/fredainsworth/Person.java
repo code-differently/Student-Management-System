@@ -12,18 +12,16 @@ public abstract class Person {
     }
 
         public void getSummary(){
-            System.out.println(this.firstName+this.lastName);
+            System.out.println("Name: "+ this.firstName+" "+this.lastName);
             //System.out.println("[email]"+this.email);
         }
 
     public String getId() {
         return id;
     }
-
     public void setId(String id) {
         this.id = id;
     }
-
   /*  public String getEmail() {
         return email;
     }
